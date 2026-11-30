@@ -882,19 +882,8 @@ kbd { font-family: var(--mono); font-size: 10px; padding: 2px 6px; border-radius
 .hc-row small { display: block; color: var(--ink-3); font-size: 11px; }
 </style>
 <style>
-/* ---- study edition by SSJ: watermark, mark and first-visit note ---- */
-body::after {
-  content: ""; position: fixed; inset: 0; z-index: 2147483000; pointer-events: none;
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='280' height='190'%3E%3Ctext x='140' y='104' text-anchor='middle' font-family='Georgia,serif' font-size='34' letter-spacing='4' fill='%23131a2b' fill-opacity='.045' transform='rotate(-24 140 95)'%3ESSJ%3C/text%3E%3C/svg%3E");
-  background-repeat: repeat;
-}
-.brand-sub .ssj { margin-left: 6px; padding: 1px 7px; border-radius: 999px; background: var(--ink); color: #fff; letter-spacing: .08em; }
-.ssj-badge {
-  position: fixed; right: max(14px, env(safe-area-inset-right, 0px)); bottom: calc(14px + env(safe-area-inset-bottom, 0px)); z-index: 2147482000;
-  padding: 5px 11px; border-radius: 999px; background: var(--card); border: 1px solid var(--line-2); box-shadow: var(--shadow);
-  font-family: var(--mono); font-size: 10.5px; letter-spacing: .08em; color: var(--ink-2); pointer-events: none;
-}
-.ssj-badge b { color: var(--ink); }
+/* ---- study edition by SSJ: a quiet mark beside the brand, and the first-visit note ---- */
+.brand-sub .ssj { margin-left: 6px; color: var(--ink-3); letter-spacing: .08em; }
 .ssj-note {
   position: fixed; left: 50%; top: calc(84px + env(safe-area-inset-top, 0px)); transform: translateX(-50%); z-index: 2147482500;
   width: min(520px, calc(100% - 32px)); padding: 16px 18px 14px; border-radius: 14px; background: var(--card); border: 1px solid var(--line-2); box-shadow: var(--shadow);
@@ -904,7 +893,6 @@ body::after {
 .ssj-note p { margin: 8px 0 0; line-height: 1.5; }
 .ssj-note button { margin-top: 12px; border: 0; border-radius: 9px; padding: 8px 16px; background: var(--accent); color: #fff; font-weight: 600; font-size: 13px; cursor: pointer; }
 @media (max-width: 900px) {
-  .ssj-badge { top: calc(8px + env(safe-area-inset-top, 0px)); bottom: auto; right: max(10px, env(safe-area-inset-right, 0px)); font-size: 9.5px; padding: 3px 8px; }
   .ssj-note { top: calc(16px + env(safe-area-inset-top, 0px)); }
 }
 </style>
@@ -6897,5 +6885,4 @@ requestAnimationFrame(reduced ? draw : loop);
 connect();
 })();
 </script>
-<div class="ssj-badge" aria-hidden="true">© 2026 <b>SSJ</b> · study edition</div>
 </body></html>
