@@ -1,5 +1,5 @@
 [
-{"id":"INDIRLTLT01STM","title":"India 10-year government bond yield, monthly","unit":"Per cent","fmt":"pct","names":[],"source":"FRED, Federal Reserve Bank of St. Louis","original":"OECD, Main Economic Indicators","url":"https://fred.stlouisfed.org/graph/fredgraph.csv?id=INDIRLTLT01STM","page":"https://fred.stlouisfed.org/series/INDIRLTLT01STM","fetchedAt":"2026-11-29T07:59:12+00:00"},
+{"id":"INDIRLTLT01STM","title":"India 10-year government bond yield, monthly","unit":"Per cent","fmt":"pct","names":[],"source":"FRED, Federal Reserve Bank of St. Louis","original":"OECD, Main Economic Indicators","url":"https://fred.stlouisfed.org/graph/fredgraph.csv?id=INDIRLTLT01STM","page":"https://fred.stlouisfed.org/series/INDIRLTLT01STM","fetchedAt":"2026-12-01T14:20:54+00:00"},
 ["2011-12-01",8.56],
 ["2012-01-01",8.235],
 ["2012-02-01",8.1925],

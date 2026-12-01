@@ -1,5 +1,5 @@
 [
-{"id":"DEXINUS","title":"Indian rupees per US dollar, spot rate","unit":"₹ per US$","fmt":"inrfx","names":["USDINR"],"source":"FRED, Federal Reserve Bank of St. Louis","original":"Board of Governors of the Federal Reserve System (H.10)","url":"https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXINUS","page":"https://fred.stlouisfed.org/series/DEXINUS","fetchedAt":"2026-11-29T07:58:50+00:00"},
+{"id":"DEXINUS","title":"Indian rupees per US dollar, spot rate","unit":"₹ per US$","fmt":"inrfx","names":["USDINR"],"source":"FRED, Federal Reserve Bank of St. Louis","original":"Board of Governors of the Federal Reserve System (H.10)","url":"https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXINUS","page":"https://fred.stlouisfed.org/series/DEXINUS","fetchedAt":"2026-12-01T14:20:28+00:00"},
 ["1973-01-02",8.02],
 ["1973-01-03",8.02],
 ["1973-01-04",8.0],
@@ -13505,5 +13505,6 @@
 ["2026-11-17",93.47],
 ["2026-11-18",93.47],
 ["2026-11-19",93.29],
-["2026-11-20",92.67]
+["2026-11-20",92.67],
+["2026-11-23",92.91]
 ]

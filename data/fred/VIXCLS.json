@@ -1,5 +1,5 @@
 [
-{"id":"VIXCLS","title":"CBOE Volatility Index (VIX)","unit":"Index","fmt":"index","names":["CBOE Volatility Index"],"source":"FRED, Federal Reserve Bank of St. Louis","original":"Cboe Global Markets","url":"https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS","page":"https://fred.stlouisfed.org/series/VIXCLS","fetchedAt":"2026-11-29T07:58:54+00:00"},
+{"id":"VIXCLS","title":"CBOE Volatility Index (VIX)","unit":"Index","fmt":"index","names":["CBOE Volatility Index"],"source":"FRED, Federal Reserve Bank of St. Louis","original":"Cboe Global Markets","url":"https://fred.stlouisfed.org/graph/fredgraph.csv?id=VIXCLS","page":"https://fred.stlouisfed.org/series/VIXCLS","fetchedAt":"2026-12-01T14:20:33+00:00"},
 ["1990-01-02",17.24],
 ["1990-01-03",18.19],
 ["1990-01-04",19.22],
@@ -9325,5 +9325,6 @@
 ["2026-11-23",26.62],
 ["2026-11-24",26.36],
 ["2026-11-25",28.29],
-["2026-11-26",26.8]
+["2026-11-26",26.8],
+["2026-11-27",23.81]
 ]

@@ -1,5 +1,5 @@
 [
-{"id":"DGS10","title":"US 10-year Treasury yield","unit":"Per cent","fmt":"pct","names":["US 10Y"],"source":"FRED, Federal Reserve Bank of St. Louis","original":"Board of Governors of the Federal Reserve System (H.15)","url":"https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10","page":"https://fred.stlouisfed.org/series/DGS10","fetchedAt":"2026-11-29T07:58:56+00:00"},
+{"id":"DGS10","title":"US 10-year Treasury yield","unit":"Per cent","fmt":"pct","names":["US 10Y"],"source":"FRED, Federal Reserve Bank of St. Louis","original":"Board of Governors of the Federal Reserve System (H.15)","url":"https://fred.stlouisfed.org/graph/fredgraph.csv?id=DGS10","page":"https://fred.stlouisfed.org/series/DGS10","fetchedAt":"2026-12-01T14:20:35+00:00"},
 ["1962-01-02",4.06],
 ["1962-01-03",4.03],
 ["1962-01-04",3.99],
@@ -16209,5 +16209,6 @@
 ["2026-11-20",4.92],
 ["2026-11-23",4.92],
 ["2026-11-24",4.91],
-["2026-11-25",4.85]
+["2026-11-25",4.85],
+["2026-11-27",4.94]
 ]
