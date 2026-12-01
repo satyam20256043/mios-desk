@@ -1,23 +1,25 @@
-# MIOS World Desk · study edition by SSJ
+# MIOS World Desk · macroeconomics study edition by SSJ
 
-A learning desk for markets and the economy, India first, with the global drivers around it.
-Made by **SSJ** for colleagues and students to study with.
+A place to study macroeconomics with real data, India first, with the world around it: growth,
+inflation, interest rates, money, the budget, the balance of payments, trade and the rupee, for
+every country and across past crises. Made by **SSJ** for colleagues and students.
 
 Open the site and use the bar at the bottom:
 
-- **World**: the globe, today's signals, past events, India's trade and balance of payments, world trade, and any World Bank indicator coloured by country.
-- **India**: India at a glance: repo rate, inflation, growth, fiscal deficit, reserves, rupee, current account and trade, each with its source, date and G20 place.
-- **Latest**: recent headlines (RBI, SEBI, PIB, US Federal Reserve, Economic Times, Business Standard, Wall Street Journal; headline and link only) and how the desk's engine reads them; add your own watch words.
-- **Numbers**: World Bank indicators for every country, RBI tables and daily market series, with race, screener, side by side, correlation, drawdowns and "after a big move".
-- **History**: 175 past events with what markets did next.
-- **What if**: push a driver (oil, rates, the rupee) and follow what it reaches.
-- **Forecasts** and **Time Machine**: write your own calls and practise on real past situations, scored for calibration.
-- **Brief**: what changed this week.
+- **India**: India at a glance: repo rate, inflation, GDP growth, fiscal deficit, forex reserves, rupee, current account and trade, each with its source, date, change over the year and place among the G20.
+- **World**: the globe. Colour countries by any World Bank indicator and year, open a country's profile, follow India's trade and balance of payments, and world trade by product.
+- **Numbers**: 44 World Bank indicators for every economy, 16 RBI Handbook tables, G20 races, a screener and two countries side by side; market series (oil, the rupee, US yields) further down.
+- **History**: 175 past events and crises, with how the economy and markets moved around them.
+- **What if**: push a driver (oil, interest rates, the rupee) and follow what it reaches.
+- **Time Machine**: a real past situation with the future hidden; say how likely each outcome was, then see what happened.
+- **Brief**: what changed this week, and US Treasury yields for the latest day.
+- **Latest**: recent macro and policy headlines (RBI, PIB, the US Fed, Economic Times, Business Standard, Wall Street Journal; headline and link only).
+- **Forecasts**: write your own calls and see how well calibrated they are.
 
-Anything you add (headlines, calls, watch words, Time Machine rounds, alerts, dates) is kept in
-**your browser only**. Nobody else sees it. Save a backup file from the Brief to keep it.
+Anything you add is kept in **your browser only**. Nobody else sees it. Save a backup file from the
+Brief to keep it.
 
-This is a study tool. It reads headlines and shows measured data; it does not forecast, and
+This is a study tool. It shows measured data and reads headlines; it does not forecast, and
 nothing here is investment advice.
 
 ## Sources
@@ -33,6 +35,6 @@ Every number on the page carries its source and date. The data belong to their o
 
 ## Edition
 
-Built 01 Dec 2026 from MIOS commit 95f2918. 85 data files, 40 built-in headlines.
+Built 01 Dec 2026 from MIOS commit c39aafc. 85 data files, 37 built-in headlines.
 
 © 2026 SSJ. Page design, text and code by SSJ; the data remain the property of their sources.
