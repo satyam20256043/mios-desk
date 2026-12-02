@@ -1,5 +1,5 @@
 [
-{"id":"DTWEXBGS","title":"Nominal broad US dollar index","unit":"Index, Jan 2006 = 100","fmt":"index","names":["DXY"],"source":"FRED, Federal Reserve Bank of St. Louis","original":"Board of Governors of the Federal Reserve System (H.10)","url":"https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS","page":"https://fred.stlouisfed.org/series/DTWEXBGS","fetchedAt":"2026-12-01T14:20:44+00:00"},
+{"id":"DTWEXBGS","title":"Nominal broad US dollar index","unit":"Index, Jan 2006 = 100","fmt":"index","names":["DXY"],"source":"FRED, Federal Reserve Bank of St. Louis","original":"Board of Governors of the Federal Reserve System (H.10)","url":"https://fred.stlouisfed.org/graph/fredgraph.csv?id=DTWEXBGS","page":"https://fred.stlouisfed.org/series/DTWEXBGS","fetchedAt":"2026-12-02T06:19:50+00:00"},
 ["2006-01-02",101.4155],
 ["2006-01-03",100.7558],
 ["2006-01-04",100.2288],

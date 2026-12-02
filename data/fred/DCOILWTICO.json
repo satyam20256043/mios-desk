@@ -1,5 +1,5 @@
 [
-{"id":"DCOILWTICO","title":"WTI crude oil, spot price","unit":"US$ per barrel","fmt":"usd2","names":["WTI Crude","Crude Oil"],"source":"FRED, Federal Reserve Bank of St. Louis","original":"U.S. Energy Information Administration","url":"https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO","page":"https://fred.stlouisfed.org/series/DCOILWTICO","fetchedAt":"2026-12-01T14:20:26+00:00"},
+{"id":"DCOILWTICO","title":"WTI crude oil, spot price","unit":"US$ per barrel","fmt":"usd2","names":["WTI Crude","Crude Oil"],"source":"FRED, Federal Reserve Bank of St. Louis","original":"U.S. Energy Information Administration","url":"https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILWTICO","page":"https://fred.stlouisfed.org/series/DCOILWTICO","fetchedAt":"2026-12-02T06:19:36+00:00"},
 ["1986-01-02",25.56],
 ["1986-01-03",26.0],
 ["1986-01-06",26.53],

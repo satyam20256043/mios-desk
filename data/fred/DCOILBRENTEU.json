@@ -1,5 +1,5 @@
 [
-{"id":"DCOILBRENTEU","title":"Brent crude oil, spot price","unit":"US$ per barrel","fmt":"usd2","names":["Brent Crude","Crude Oil"],"source":"FRED, Federal Reserve Bank of St. Louis","original":"U.S. Energy Information Administration","url":"https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU","page":"https://fred.stlouisfed.org/series/DCOILBRENTEU","fetchedAt":"2026-12-01T14:20:24+00:00"},
+{"id":"DCOILBRENTEU","title":"Brent crude oil, spot price","unit":"US$ per barrel","fmt":"usd2","names":["Brent Crude","Crude Oil"],"source":"FRED, Federal Reserve Bank of St. Louis","original":"U.S. Energy Information Administration","url":"https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU","page":"https://fred.stlouisfed.org/series/DCOILBRENTEU","fetchedAt":"2026-12-02T06:19:34+00:00"},
 ["1987-05-20",18.63],
 ["1987-05-21",18.45],
 ["1987-05-22",18.55],
