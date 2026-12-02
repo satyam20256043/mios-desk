@@ -35,6 +35,6 @@ Every number on the page carries its source and date. The data belong to their o
 
 ## Edition
 
-Built 01 Dec 2026 from MIOS commit bd450c9. 85 data files, 37 built-in headlines.
+Built 02 Dec 2026 from MIOS commit bd450c9. 85 data files, 38 built-in headlines.
 
 © 2026 SSJ. Page design, text and code by SSJ; the data remain the property of their sources.
