@@ -1,5 +1,5 @@
 [
-{"kind":"about","builtAt":"2026-12-02T06:20:30+00:00","note":"Measured changes around each event. Many things happen in the same years, so this shows co-movement, not proof that the event caused it.","sources":["World Bank, World Development Indicators (growth, inflation, exchange rate)"],"countries":["IND","USA","CHN","JPN","DEU","GBR","FRA","ITA","CAN","KOR","AUS","BRA","MEX","RUS","SAU","ZAF","TUR","IDN","ARG","WLD"]},
+{"kind":"about","builtAt":"2026-12-05T17:57:47+00:00","note":"Measured changes around each event. Many things happen in the same years, so this shows co-movement, not proof that the event caused it.","sources":["World Bank, World Development Indicators (growth, inflation, exchange rate)"],"countries":["IND","USA","CHN","JPN","DEU","GBR","FRA","ITA","CAN","KOR","AUS","BRA","MEX","RUS","SAU","ZAF","TUR","IDN","ARG","WLD"]},
 {"id":"h018","year":1929,"countries":{}},
 {"id":"h019","year":1930,"countries":{}},
 {"id":"h020","year":1931,"countries":{}},

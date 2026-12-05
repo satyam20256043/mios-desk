@@ -1,5 +1,5 @@
 [
-{"id":"CPIAUCSL","title":"US consumer price index, all items, seasonally adjusted, monthly","unit":"Index, 1982-84 = 100","fmt":"index","names":["US CPI"],"source":"FRED, Federal Reserve Bank of St. Louis","original":"U.S. Bureau of Labor Statistics","url":"https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL","page":"https://fred.stlouisfed.org/series/CPIAUCSL","fetchedAt":"2026-12-02T06:20:00+00:00"},
+{"id":"CPIAUCSL","title":"US consumer price index, all items, seasonally adjusted, monthly","unit":"Index, 1982-84 = 100","fmt":"index","names":["US CPI"],"source":"FRED, Federal Reserve Bank of St. Louis","original":"U.S. Bureau of Labor Statistics","url":"https://fred.stlouisfed.org/graph/fredgraph.csv?id=CPIAUCSL","page":"https://fred.stlouisfed.org/series/CPIAUCSL","fetchedAt":"2026-12-05T17:57:18+00:00"},
 ["1947-01-01",21.48],
 ["1947-02-01",21.62],
 ["1947-03-01",22.0],
